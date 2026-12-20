@@ -1315,32 +1315,12 @@ tbody tr:hover td { background: var(--surface-muted); }
     gap: 12px;
     text-align: center;
 }
-.footer-brand {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-weight: 700;
-    color: var(--text-primary);
-    text-decoration: none;
-    font-size: 0.95rem;
-    letter-spacing: -0.02em;
-}
-.footer-brand .footer-mark {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 22px;
-    height: 22px;
-    border-radius: 6px;
-    background: linear-gradient(140deg, var(--primary-light), var(--primary-hover));
-    color: #fff;
-}
-.footer-brand .footer-mark svg { width: 13px; height: 13px; display: block; }
-.footer-brand span { color: var(--text-muted); font-weight: 500; font-size: 0.84rem; letter-spacing: 0; }
 .footer-nav { display: flex; gap: 22px; flex-wrap: wrap; justify-content: center; }
 .footer-nav a { color: var(--text-secondary); text-decoration: none; font-size: 0.85rem; transition: var(--transition); }
 .footer-nav a:hover { color: var(--primary); }
 .footer-copy { font-size: 0.78rem; color: var(--text-muted); }
+.footer-copy a { color: var(--primary); text-decoration: none; }
+.footer-copy a:hover { text-decoration: underline; }
 
 /* ----------------------------------------------------------
    PRINT
